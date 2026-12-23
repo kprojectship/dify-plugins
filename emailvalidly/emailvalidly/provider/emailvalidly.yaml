@@ -6,7 +6,7 @@ identity:
   description:
     en_US: Verify an email address before a signup or CRM import.
   icon: icon.png
-  tags: [business, devtools]
+  tags: [business, utilities]
 credentials_for_provider:
   api_key:
     type: secret-input

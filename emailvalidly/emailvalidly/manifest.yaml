@@ -26,6 +26,6 @@ privacy: PRIVACY.md
 verified: false
 repo: https://github.com/kprojectship/dify-plugins/tree/add-emailvalidly-0.0.1/emailvalidly/emailvalidly
 contact: hello@emailvalidly.com
-tags: [business, devtools]
+tags: [business, utilities]
 network:
   domains: [www.emailvalidly.com]
