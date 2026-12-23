@@ -4,4 +4,4 @@ Each verification sends one email address, an opaque event ID, the deep-check fl
 
 The plugin has no local database, analytics, logging or additional recipients. Dify stores the provider key and may retain workflow inputs and results, including the email address. Review workspace logging and retention before processing personal data. The response includes verification results and can include the original address. Only process addresses you have permission to verify. Use opaque event identifiers without personal details.
 
-See [EmailValidly](https://www.emailvalidly.com/) for service policies. Contact hello@emailvalidly.com for data questions.
+See [EmailValidly’s privacy policy](https://www.emailvalidly.com/privacy) for service details. Contact hello@emailvalidly.com for data questions.
