@@ -1,0 +1,40 @@
+identity:
+  name: verify_email
+  author: emailvalidly
+  label:
+    en_US: Verify Email Address
+description:
+  human:
+    en_US: Verify one permitted address. New requests can consume credits.
+  llm: Verify one email address with permission. Use a stable event ID for retries. An unknown result is inconclusive. Never infer consent from the result.
+parameters:
+  - name: email
+    type: string
+    required: true
+    label:
+      en_US: Email address
+    human_description:
+      en_US: One address you have permission to verify.
+    llm_description: A single authorized email address without spaces.
+    form: llm
+  - name: event_id
+    type: string
+    required: true
+    label:
+      en_US: Verification event ID
+    human_description:
+      en_US: Use a stable, unique event ID with 8 to 100 letters, numbers, underscores or hyphens.
+    llm_description: Use a unique opaque ID for each new check. Reuse the same ID on retries with unchanged inputs.
+    form: llm
+  - name: deep
+    type: boolean
+    required: false
+    default: false
+    label:
+      en_US: Deep check
+    human_description:
+      en_US: Include SMTP and catch-all probes on eligible plans.
+    form: form
+extra:
+  python:
+    source: tools/verify_email.py

@@ -1,0 +1,25 @@
+identity:
+  author: emailvalidly
+  name: emailvalidly
+  label:
+    en_US: EmailValidly
+  description:
+    en_US: Verify an email address before a signup or CRM import.
+  icon: icon.png
+  tags: [business, devtools]
+credentials_for_provider:
+  api_key:
+    type: secret-input
+    required: true
+    label:
+      en_US: EmailValidly API key
+    placeholder:
+      en_US: Workspace API key
+    help:
+      en_US: Create a key in your EmailValidly workspace. A verification uses your allowance or a credit.
+    url: https://www.emailvalidly.com/email-verification-api
+tools:
+  - tools/verify_email.yaml
+extra:
+  python:
+    source: provider/emailvalidly.py

@@ -1,0 +1,31 @@
+version: 0.0.1
+type: plugin
+author: emailvalidly
+name: emailvalidly
+label:
+  en_US: EmailValidly
+description:
+  en_US: Check one email address for delivery risks and route uncertain results separately in Dify workflows.
+icon: icon.png
+resource:
+  memory: 268435456
+  permission: {}
+plugins:
+  tools:
+    - provider/emailvalidly.yaml
+meta:
+  version: 0.0.1
+  arch: [amd64, arm64]
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: 1.0.0
+created_at: "2026-12-23T00:00:00Z"
+privacy: PRIVACY.md
+verified: false
+repo: https://github.com/kprojectship/dify-plugins/tree/add-emailvalidly-0.0.1/emailvalidly/emailvalidly
+contact: hello@emailvalidly.com
+tags: [business, devtools]
+network:
+  domains: [www.emailvalidly.com]
